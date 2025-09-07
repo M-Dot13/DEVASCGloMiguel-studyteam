@@ -1,0 +1,7 @@
+<<<<<<< HEAD
+I am on my way to passing the sem 4 DevNet DEVASC exam
+=======
+I am on my way to passing the sem 4 NetAcad DEVASC exam
+>>>>>>> test
+I am beggining to understand my crush like Git!
+This text was added originally while in the feature branch
